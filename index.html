@@ -6,179 +6,46 @@
 <meta name="theme-color" content="#10251c">
 <meta name="description" content="Tanvir Livestock — Premium quality cattle, trusted service and a better buying experience.">
 <title>Tanvir Livestock | Premium Cattle</title>
-
 <style>
-:root {
-  --green:#10251c;
-  --green2:#183a2b;
-  --gold:#c9a45c;
-  --cream:#f6f3eb;
-  --white:#fff;
-  --muted:#a9b4aa;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:Arial,"Noto Sans Bengali",sans-serif;
-  background:var(--cream);
-  color:#17281f;
-}
-a{text-decoration:none;color:inherit}
-button{font:inherit;cursor:pointer}
-.topbar{
-  background:#0b1c15;color:#d9c18d;
-  text-align:center;padding:9px 12px;
-  font-size:12px;letter-spacing:1.4px;
-}
-header{
-  background:var(--green);
-  color:white;padding:18px 6%;
-  display:flex;align-items:center;
-  justify-content:space-between;gap:15px;
-  position:sticky;top:0;z-index:20;
-  border-bottom:1px solid #ffffff18;
-}
-.brand{display:flex;align-items:center;gap:11px}
-.logo{
-  width:43px;height:43px;border:1px solid var(--gold);
-  border-radius:50%;display:grid;place-items:center;
-  color:var(--gold);font-size:22px;
-}
-.brand h1{font-size:19px;margin:0;letter-spacing:1px}
-.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2px;margin-top:4px}
-nav{display:flex;gap:23px;align-items:center}
-nav a{font-size:13px;color:#e5e9e4}
-nav a:hover{color:var(--gold)}
-.lang{
-  border:1px solid var(--gold);color:var(--gold);
-  background:transparent;padding:9px 13px;border-radius:3px;
-}
-.hero{
-  background:
-   linear-gradient(90deg,rgba(8,26,18,.96),rgba(8,26,18,.78)),
-   radial-gradient(ellipse at 80% 30%,#45674b 0%,#10251c 60%);
-  min-height:510px;color:white;
-  display:flex;align-items:center;padding:75px 8%;
-}
-.hero-content{max-width:720px}
-.eyebrow{
-  color:var(--gold);font-size:12px;
-  letter-spacing:3px;text-transform:uppercase;
-}
-.hero h2{
-  font-family:Georgia,serif;
-  font-size:clamp(38px,7vw,67px);
-  line-height:1.12;font-weight:normal;
-  margin:20px 0;
-}
-.hero h2 span{color:var(--gold);font-style:italic}
+:root{--green:#10251c;--green2:#183a2b;--gold:#c9a45c;--cream:#f6f3eb;--white:#fff;--muted:#a9b4aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;background:var(--cream);color:#17281f}
+a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
+.topbar{background:#0b1c15;color:#d9c18d;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:1.4px}
+header{background:var(--green);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff18}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}
+.brand h1{font-size:19px;margin:0;letter-spacing:1px}.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2px;margin-top:4px}
+nav{display:flex;gap:23px;align-items:center}nav a{font-size:13px;color:#e5e9e4}nav a:hover{color:var(--gold)}
+.lang{border:1px solid var(--gold);color:var(--gold);background:transparent;padding:9px 13px;border-radius:3px}
+.hero{background:linear-gradient(90deg,rgba(8,26,18,.96),rgba(8,26,18,.78)),radial-gradient(ellipse at 80% 30%,#45674b 0%,#10251c 60%);min-height:510px;color:white;display:flex;align-items:center;padding:75px 8%}
+.hero-content{max-width:720px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase}
+.hero h2{font-family:Georgia,serif;font-size:clamp(38px,7vw,67px);line-height:1.12;font-weight:normal;margin:20px 0}.hero h2 span{color:var(--gold);font-style:italic}
 .hero p{color:#d0d8d0;line-height:1.9;max-width:560px;font-size:15px}
-.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
-.btn{
-  display:inline-block;padding:15px 23px;
-  background:var(--gold);color:#15251b;
-  font-weight:bold;font-size:13px;
-  border:1px solid var(--gold);
-}
-.btn-outline{background:transparent;color:white}
-.btn:hover{opacity:.85}
-.section{padding:75px 7%}
-.section-head{text-align:center;margin-bottom:35px}
-.kicker{color:#9a773d;font-size:11px;letter-spacing:3px}
-.section h2{
-  font-family:Georgia,serif;
-  font-size:clamp(29px,5vw,42px);
-  font-weight:normal;margin:12px 0;
-}
-.section-head p{color:#718075;line-height:1.8}
-.features{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:18px;margin-top:32px;
-}
-.feature{
-  background:white;padding:28px 22px;
-  border:1px solid #e6e1d5;text-align:center;
-}
-.feature .symbol{font-size:27px;color:#a78343}
-.feature h3{font-size:16px;margin:14px 0 9px}
-.feature p{font-size:13px;line-height:1.8;color:#78847b}
-.cattle{background:#eeeae0}
-.search{
-  width:100%;max-width:480px;padding:14px;
-  border:1px solid #d9d1c0;background:white;
-  margin:0 auto 25px;display:block;
-  outline-color:var(--gold);
-}
-.cattle-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-.cattle-card{
-  background:white;border:1px solid #e2ddcf;
-  overflow:hidden;
-}
-.cattle-photo{
-  height:190px;background:#dce2d7;
-  display:grid;place-items:center;
-  color:#68776a;font-size:43px;
-}
-.cattle-info{padding:20px}
-.cattle-info h3{margin:0 0 9px;font-size:18px}
-.cattle-info p{font-size:13px;color:#718075;line-height:1.7}
-.price{font-size:19px;color:#8a682f;font-weight:bold}
-.empty{
-  text-align:center;background:white;
-  padding:38px 20px;border:1px dashed #c9b98f;
-  grid-column:1/-1;
-}
-.about{
-  background:var(--green);color:white;
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:40px;align-items:center;
-}
-.about h2{font-family:Georgia,serif;font-size:38px;font-weight:normal}
-.about p{color:#c7d1c8;line-height:2;font-size:14px}
-.about-mark{
-  border:1px solid #9e854e;
-  min-height:240px;display:grid;place-items:center;
-  color:var(--gold);font-family:Georgia,serif;
-  font-size:clamp(25px,5vw,45px);text-align:center;
-}
-.contact-box{
-  max-width:650px;margin:auto;text-align:center;
-  background:white;padding:35px 25px;
-  border:1px solid #e3ddcf;
-}
-footer{
-  background:#091a12;color:#c6d0c6;
-  text-align:center;padding:30px 15px;
-  font-size:12px;line-height:2;
-}
-footer strong{color:var(--gold)}
-@media(max-width:700px){
-  header{padding:14px 4%;flex-wrap:wrap}
-  nav{order:3;width:100%;justify-content:center;gap:15px;flex-wrap:wrap}
-  nav a{font-size:12px}
-  .hero{min-height:470px;padding:65px 7%}
-  .features,.cattle-grid{grid-template-columns:1fr}
-  .about{grid-template-columns:1fr}
-  .section{padding:55px 6%}
-}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:15px 23px;background:var(--gold);color:#15251b;font-weight:bold;font-size:13px;border:1px solid var(--gold);border-radius:2px}
+.btn-outline{background:transparent;color:white}.btn:hover{opacity:.85}
+.section{padding:75px 7%}.section-head{text-align:center;margin-bottom:35px}.kicker{color:#9a773d;font-size:11px;letter-spacing:3px}
+.section h2{font-family:Georgia,serif;font-size:clamp(29px,5vw,42px);font-weight:normal;margin:12px 0}.section-head p{color:#718075;line-height:1.8}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.feature{background:white;padding:28px 22px;border:1px solid #e6e1d5;text-align:center}
+.feature .symbol{font-size:27px;color:#a78343}.feature h3{font-size:16px;margin:14px 0 9px}.feature p{font-size:13px;line-height:1.8;color:#78847b}
+.cattle{background:#eeeae0}.search{width:100%;max-width:480px;padding:14px;border:1px solid #d9d1c0;background:white;margin:0 auto 25px;display:block;outline-color:var(--gold)}
+.cattle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.cattle-card{background:white;border:1px solid #e2ddcf;overflow:hidden}
+.cattle-photo{height:190px;background:#dce2d7;display:grid;place-items:center;color:#68776a;font-size:43px;overflow:hidden}
+.cattle-info{padding:20px}.cattle-info h3{margin:0 0 9px;font-size:18px}.cattle-info p{font-size:13px;color:#718075;line-height:1.7}.price{font-size:19px;color:#8a682f;font-weight:bold}
+.empty{text-align:center;background:white;padding:38px 20px;border:1px dashed #c9b98f;grid-column:1/-1}
+.about{background:var(--green);color:white;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about h2{font-family:Georgia,serif;font-size:38px;font-weight:normal}.about p{color:#c7d1c8;line-height:2;font-size:14px}
+.about-mark{border:1px solid #9e854e;min-height:240px;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:clamp(25px,5vw,45px);text-align:center}
+.contact-box{max-width:650px;margin:auto;text-align:center;background:white;padding:35px 25px;border:1px solid #e3ddcf}
+.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+.whatsapp-btn{background:#16834a;color:white;border-color:#16834a}
+.phone-number{font-size:19px;font-weight:bold;letter-spacing:1px;color:#183a2b}
+footer{background:#091a12;color:#c6d0c6;text-align:center;padding:30px 15px;font-size:12px;line-height:2}footer strong{color:var(--gold)}
+@media(max-width:700px){header{padding:14px 4%;flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:15px;flex-wrap:wrap}nav a{font-size:12px}.hero{min-height:470px;padding:65px 7%}.features,.cattle-grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.section{padding:55px 6%}}
 </style>
 </head>
-
 <body>
 <div class="topbar" id="topbar">A TRUSTED NAME IN QUALITY CATTLE</div>
-
 <header>
-  <div class="brand">
-    <div class="logo">TL</div>
-    <div>
-      <h1>Tanvir Livestock</h1>
-      <small>PREMIUM CATTLE</small>
-    </div>
-  </div>
+  <div class="brand"><div class="logo">TL</div><div><h1>Tanvir Livestock</h1><small>PREMIUM CATTLE</small></div></div>
   <nav>
     <a href="#home" data-bn="হোম" data-en="Home">হোম</a>
     <a href="#about" data-bn="আমাদের সম্পর্কে" data-en="About">আমাদের সম্পর্কে</a>
@@ -187,97 +54,44 @@ footer strong{color:var(--gold)}
     <button class="lang" onclick="toggleLanguage()">EN / বাংলা</button>
   </nav>
 </header>
-
 <main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow" id="eyebrow">WELCOME TO TANVIR LIVESTOCK</div>
-    <h2 id="heroTitle">বিশ্বস্ততার সাথে<br><span>সেরা গরু</span> নির্বাচন</h2>
-    <p id="heroText">আপনার পছন্দ ও প্রয়োজন অনুযায়ী গরু খুঁজে নিতে আমাদের সাথে থাকুন। গুণগত মান, স্বচ্ছতা এবং বিশ্বস্ততাই আমাদের অঙ্গীকার।</p>
-    <div class="actions">
-      <a class="btn" href="#cattle" id="browseBtn">গরু দেখুন →</a>
-      <a class="btn btn-outline" href="#contact" id="contactBtn">যোগাযোগ করুন</a>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-head">
-    <div class="kicker">WHY TANVIR LIVESTOCK</div>
-    <h2 id="whyTitle">কেন আমাদের বেছে নেবেন?</h2>
-    <p id="whyText">একটি ভালো কেনাকাটার অভিজ্ঞতার জন্য আমাদের প্রতিশ্রুতি।</p>
-  </div>
+<section class="hero" id="home"><div class="hero-content">
+  <div class="eyebrow" id="eyebrow">WELCOME TO TANVIR LIVESTOCK</div>
+  <h2 id="heroTitle">বিশ্বস্ততার সাথে<br><span>সেরা গরু</span> নির্বাচন</h2>
+  <p id="heroText">আপনার পছন্দ ও প্রয়োজন অনুযায়ী গরু খুঁজে নিতে আমাদের সাথে থাকুন। গুণগত মান, স্বচ্ছতা এবং বিশ্বস্ততাই আমাদের অঙ্গীকার।</p>
+  <div class="actions"><a class="btn" href="#cattle" id="browseBtn">গরু দেখুন →</a><a class="btn btn-outline" href="#contact" id="contactBtn">যোগাযোগ করুন</a></div>
+</div></section>
+<section class="section"><div class="section-head"><div class="kicker">WHY TANVIR LIVESTOCK</div><h2 id="whyTitle">কেন আমাদের বেছে নেবেন?</h2><p id="whyText">একটি ভালো কেনাকাটার অভিজ্ঞতার জন্য আমাদের প্রতিশ্রুতি।</p></div>
   <div class="features">
-    <div class="feature">
-      <div class="symbol">✦</div>
-      <h3 id="f1">মানের প্রতি যত্ন</h3>
-      <p id="f1p">প্রতিটি গরুর তথ্য ও বিবরণ গুরুত্বের সাথে উপস্থাপন করা হবে।</p>
-    </div>
-    <div class="feature">
-      <div class="symbol">◇</div>
-      <h3 id="f2">স্বচ্ছ যোগাযোগ</h3>
-      <p id="f2p">ক্রেতার প্রশ্ন ও প্রয়োজন অনুযায়ী সরাসরি যোগাযোগের সুযোগ।</p>
-    </div>
-    <div class="feature">
-      <div class="symbol">♧</div>
-      <h3 id="f3">বিশ্বস্ত সেবা</h3>
-      <p id="f3p">ক্রেতার আস্থা ও সন্তুষ্টিকে আমরা গুরুত্ব দিই।</p>
-    </div>
+    <div class="feature"><div class="symbol">✦</div><h3 id="f1">মানের প্রতি যত্ন</h3><p id="f1p">প্রতিটি গরুর তথ্য ও বিবরণ গুরুত্বের সাথে উপস্থাপন করা হবে।</p></div>
+    <div class="feature"><div class="symbol">◇</div><h3 id="f2">স্বচ্ছ যোগাযোগ</h3><p id="f2p">ক্রেতার প্রশ্ন ও প্রয়োজন অনুযায়ী সরাসরি যোগাযোগের সুযোগ।</p></div>
+    <div class="feature"><div class="symbol">♧</div><h3 id="f3">বিশ্বস্ত সেবা</h3><p id="f3p">ক্রেতার আস্থা ও সন্তুষ্টিকে আমরা গুরুত্ব দিই।</p></div>
   </div>
 </section>
-
-<section class="section cattle" id="cattle">
-  <div class="section-head">
-    <div class="kicker">OUR COLLECTION</div>
-    <h2 id="cattleTitle">আমাদের গরুর সংগ্রহ</h2>
-    <p id="cattleText">আপনার পছন্দের গরুটি খুঁজে নিন।</p>
-  </div>
-  <input class="search" id="search" type="search" placeholder="গরুর নাম বা বিবরণ দিয়ে খুঁজুন..." oninput="renderCattle()">
-  <div class="cattle-grid" id="cattleGrid"></div>
+<section class="section cattle" id="cattle"><div class="section-head"><div class="kicker">OUR COLLECTION</div><h2 id="cattleTitle">আমাদের গরুর সংগ্রহ</h2><p id="cattleText">আপনার পছন্দের গরুটি খুঁজে নিন।</p></div>
+  <input class="search" id="search" type="search" placeholder="গরুর নাম বা বিবরণ দিয়ে খুঁজুন..." oninput="renderCattle()"><div class="cattle-grid" id="cattleGrid"></div>
 </section>
-
-<section class="section about" id="about">
-  <div>
-    <div class="kicker">OUR STORY</div>
-    <h2 id="aboutTitle">Tanvir Livestock</h2>
-    <p id="aboutText">আমাদের লক্ষ্য হলো ক্রেতাদের কাছে গরুর তথ্য সুন্দর ও সহজভাবে পৌঁছে দেওয়া। আপনার আস্থা আমাদের কাছে মূল্যবান।</p>
-  </div>
-  <div class="about-mark">TANVIR<br>LIVESTOCK</div>
-</section>
-
-<section class="section" id="contact">
-  <div class="section-head">
-    <div class="kicker">GET IN TOUCH</div>
-    <h2 id="contactTitle">আমাদের সাথে যোগাযোগ করুন</h2>
-    <p id="contactText">গরু সম্পর্কে জানতে বা কিনতে সরাসরি যোগাযোগ করুন।</p>
-  </div>
-  <div class="contact-box">
-    <h3>Tanvir Livestock</h3>
-    <p id="contactHelp">ফোন ও WhatsApp নম্বর শীঘ্রই এখানে যুক্ত করা হবে।</p>
-    <a class="btn" href="#home" id="backTop">উপরে ফিরে যান ↑</a>
+<section class="section about" id="about"><div><div class="kicker">OUR STORY</div><h2 id="aboutTitle">Tanvir Livestock</h2><p id="aboutText">আমাদের লক্ষ্য হলো ক্রেতাদের কাছে গরুর তথ্য সুন্দর ও সহজভাবে পৌঁছে দেওয়া। আপনার আস্থা আমাদের কাছে মূল্যবান।</p></div><div class="about-mark">TANVIR<br>LIVESTOCK</div></section>
+<section class="section" id="contact"><div class="section-head"><div class="kicker">GET IN TOUCH</div><h2 id="contactTitle">আমাদের সাথে যোগাযোগ করুন</h2><p id="contactText">গরু সম্পর্কে জানতে বা কিনতে সরাসরি যোগাযোগ করুন।</p></div>
+  <div class="contact-box"><h3>Tanvir Livestock</h3><p id="contactHelp">ফোন অথবা WhatsApp-এ সরাসরি যোগাযোগ করুন।</p><div class="phone-number">01571507678</div>
+    <div class="contact-actions">
+      <a class="btn" href="tel:+8801571507678" id="callBtn">ফোন করুন</a>
+      <a class="btn whatsapp-btn" href="https://wa.me/8801571507678?text=আসসালামু%20আলাইকুম%2C%20Tanvir%20Livestock%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" id="whatsappBtn">WhatsApp করুন</a>
+    </div>
+    <p style="margin-top:25px"><a class="btn btn-outline" style="background:var(--green);color:white" href="#home" id="backTop">উপরে ফিরে যান ↑</a></p>
   </div>
 </section>
 </main>
-
-<footer>
-  <strong>Tanvir Livestock</strong><br>
-  Premium Cattle Marketplace<br>
-  © 2026 Tanvir Livestock. All Rights Reserved.
-</footer>
-
+<footer><strong>Tanvir Livestock</strong><br>Premium Cattle Marketplace<br>© 2026 Tanvir Livestock. All Rights Reserved.</footer>
 <script>
 // নিজের গরুর তথ্য এখানে যোগ করবে।
 const cattle = [
   // উদাহরণ:
   // {name:"গরুর নাম", description:"বয়স ও অন্যান্য তথ্য", price:"দাম লিখুন", image:"ছবির লিংক"}
 ];
-
-// WhatsApp নম্বর: দেশের কোডসহ লিখবে, + বা স্পেস ছাড়া।
-// উদাহরণ: 8801XXXXXXXXX
-const WHATSAPP_NUMBER = "";
-
+// WhatsApp নম্বর দেশের কোডসহ, + বা স্পেস ছাড়া।
+const WHATSAPP_NUMBER = "8801571507678";
 let english = false;
-
 function toggleLanguage(){
   english = !english;
   document.documentElement.lang = english ? "en" : "bn";
@@ -286,54 +100,35 @@ function toggleLanguage(){
     eyebrow:["TANVIR LIVESTOCK-এ স্বাগতম","WELCOME TO TANVIR LIVESTOCK"],
     heroTitle:["বিশ্বস্ততার সাথে<br><span>সেরা গরু</span> নির্বাচন","Choose <span>Quality Cattle</span><br>With Confidence"],
     heroText:["আপনার পছন্দ ও প্রয়োজন অনুযায়ী গরু খুঁজে নিতে আমাদের সাথে থাকুন। গুণগত মান, স্বচ্ছতা এবং বিশ্বস্ততাই আমাদের অঙ্গীকার।","Find cattle that match your needs. Quality, transparency and trust are our commitment."],
-    browseBtn:["গরু দেখুন →","Explore Cattle →"],
-    contactBtn:["যোগাযোগ করুন","Contact Us"],
-    whyTitle:["কেন আমাদের বেছে নেবেন?","Why Choose Us?"],
-    whyText:["একটি ভালো কেনাকাটার অভিজ্ঞতার জন্য আমাদের প্রতিশ্রুতি।","Our commitment to a better buying experience."],
-    f1:["মানের প্রতি যত্ন","Quality Matters"],
-    f1p:["প্রতিটি গরুর তথ্য ও বিবরণ গুরুত্বের সাথে উপস্থাপন করা হবে।","We present cattle details with care."],
-    f2:["স্বচ্ছ যোগাযোগ","Clear Communication"],
-    f2p:["ক্রেতার প্রশ্ন ও প্রয়োজন অনুযায়ী সরাসরি যোগাযোগের সুযোগ।","Direct communication for your questions and needs."],
-    f3:["বিশ্বস্ত সেবা","Trusted Service"],
-    f3p:["ক্রেতার আস্থা ও সন্তুষ্টিকে আমরা গুরুত্ব দিই।","Customer trust and satisfaction matter to us."],
-    cattleTitle:["আমাদের গরুর সংগ্রহ","Our Cattle Collection"],
-    cattleText:["আপনার পছন্দের গরুটি খুঁজে নিন।","Find the cattle that suits you."],
+    browseBtn:["গরু দেখুন →","Explore Cattle →"],contactBtn:["যোগাযোগ করুন","Contact Us"],
+    whyTitle:["কেন আমাদের বেছে নেবেন?","Why Choose Us?"],whyText:["একটি ভালো কেনাকাটার অভিজ্ঞতার জন্য আমাদের প্রতিশ্রুতি।","Our commitment to a better buying experience."],
+    f1:["মানের প্রতি যত্ন","Quality Matters"],f1p:["প্রতিটি গরুর তথ্য ও বিবরণ গুরুত্বের সাথে উপস্থাপন করা হবে।","We present cattle details with care."],
+    f2:["স্বচ্ছ যোগাযোগ","Clear Communication"],f2p:["ক্রেতার প্রশ্ন ও প্রয়োজন অনুযায়ী সরাসরি যোগাযোগের সুযোগ।","Direct communication for your questions and needs."],
+    f3:["বিশ্বস্ত সেবা","Trusted Service"],f3p:["ক্রেতার আস্থা ও সন্তুষ্টিকে আমরা গুরুত্ব দিই।","Customer trust and satisfaction matter to us."],
+    cattleTitle:["আমাদের গরুর সংগ্রহ","Our Cattle Collection"],cattleText:["আপনার পছন্দের গরুটি খুঁজে নিন।","Find the cattle that suits you."],
     aboutTitle:["Tanvir Livestock","About Tanvir Livestock"],
     aboutText:["আমাদের লক্ষ্য হলো ক্রেতাদের কাছে গরুর তথ্য সুন্দর ও সহজভাবে পৌঁছে দেওয়া। আপনার আস্থা আমাদের কাছে মূল্যবান।","Our goal is to present cattle information clearly and make it easy for customers to connect. Your trust matters."],
-    contactTitle:["আমাদের সাথে যোগাযোগ করুন","Contact Us"],
-    contactText:["গরু সম্পর্কে জানতে বা কিনতে সরাসরি যোগাযোগ করুন।","Contact us to learn more or enquire about cattle."],
-    contactHelp:["ফোন ও WhatsApp নম্বর শীঘ্রই এখানে যুক্ত করা হবে।","Phone and WhatsApp details will be added here soon."],
-    backTop:["উপরে ফিরে যান ↑","Back to Top ↑"]
+    contactTitle:["আমাদের সাথে যোগাযোগ করুন","Contact Us"],contactText:["গরু সম্পর্কে জানতে বা কিনতে সরাসরি যোগাযোগ করুন।","Contact us to learn more or enquire about cattle."],
+    contactHelp:["ফোন অথবা WhatsApp-এ সরাসরি যোগাযোগ করুন।","Call or message us directly on WhatsApp."],
+    callBtn:["ফোন করুন","Call Now"],whatsappBtn:["WhatsApp করুন","Chat on WhatsApp"],backTop:["উপরে ফিরে যান ↑","Back to Top ↑"]
   };
-  for(const id in ids){
-    document.getElementById(id).innerHTML = ids[id][english?1:0];
-  }
+  for(const id in ids) document.getElementById(id).innerHTML = ids[id][english?1:0];
   document.getElementById("search").placeholder = english ? "Search cattle..." : "গরুর নাম বা বিবরণ দিয়ে খুঁজুন...";
   renderCattle();
 }
-
 function renderCattle(){
   const q = document.getElementById("search").value.toLowerCase();
   const grid = document.getElementById("cattleGrid");
   const matches = cattle.filter(c => (c.name+" "+c.description).toLowerCase().includes(q));
   if(!matches.length){
-    grid.innerHTML = `<div class="empty">
-      <div style="font-size:36px">🐄</div>
-      <h3>${english?"New cattle listings coming soon":"নতুন গরুর তালিকা শীঘ্রই আসছে"}</h3>
-      <p>${english?"Please contact us for current availability.":"বর্তমানে কী কী গরু আছে জানতে আমাদের সাথে যোগাযোগ করুন।"}</p>
-    </div>`;
+    grid.innerHTML = `<div class="empty"><div style="font-size:36px">🐄</div><h3>${english?"New cattle listings coming soon":"নতুন গরুর তালিকা শীঘ্রই আসছে"}</h3><p>${english?"Please contact us for current availability.":"বর্তমানে কী কী গরু আছে জানতে আমাদের সাথে যোগাযোগ করুন।"}</p></div>`;
     return;
   }
   grid.innerHTML = matches.map(c => `
     <article class="cattle-card">
-      <div class="cattle-photo">
-        ${c.image ? `<img src="${c.image}" alt="${c.name}" style="width:100%;height:100%;object-fit:cover">` : "🐄"}
-      </div>
-      <div class="cattle-info">
-        <h3>${c.name}</h3>
-        <p>${c.description}</p>
-        <div class="price">${c.price}</div>
-        ${WHATSAPP_NUMBER ? `<a class="btn" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("আমি "+c.name+" সম্পর্কে জানতে চাই।")}">${english?"Enquire on WhatsApp":"WhatsApp-এ যোগাযোগ"}</a>` : ""}
+      <div class="cattle-photo">${c.image ? `<img src="${c.image}" alt="${c.name}" style="width:100%;height:100%;object-fit:cover">` : "🐄"}</div>
+      <div class="cattle-info"><h3>${c.name}</h3><p>${c.description}</p><div class="price">${c.price}</div>
+        <a class="btn whatsapp-btn" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("আমি "+c.name+" সম্পর্কে জানতে চাই।")}">${english?"Enquire on WhatsApp":"WhatsApp-এ যোগাযোগ"}</a>
       </div>
     </article>`).join("");
 }
